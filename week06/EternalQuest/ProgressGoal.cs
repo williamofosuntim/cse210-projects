@@ -42,6 +42,6 @@ public class ProgressGoal : Goal
 
     public override string GetStringRepresentation()
     {
-        return $"ProgressGoal:{_shortName},{_description},{_points},{_bonus},{_targetAmount},{_currentAmount}";
+        return $"ProgressGoal:{_shortName},{_description},{_points},{_targetAmount},{_bonus},{_currentAmount}";
     }
 }
